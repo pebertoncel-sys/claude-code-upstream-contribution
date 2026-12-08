@@ -32,6 +32,15 @@ Before changing files:
 - Check for an existing fix or duplicate pull request when repository access permits. If this cannot be checked, disclose that limitation.
 - Do not select formatting-only, naming-only, or broad refactoring work as an upstream contribution unless the project explicitly requests it.
 
+### Optional strict shortlist mode
+
+When the user asks to discover or compare multiple issues, apply any eligibility filters they specify before recommending candidates. Do not silently make a user's filters mandatory for other users.
+
+- For each candidate, verify the current issue state and labels, assignment status, and related open pull requests when repository access permits. Check the project's contribution guidance and any policy on AI assistance before claiming that AI-assisted work is allowed.
+- Apply recent project activity or a required label only when the user requests that filter. Treat a label as equivalent only when the project's own guidance supports that interpretation.
+- Present a compact evidence record for each candidate: issue link, label(s), open/closed state, assignee state, related-PR check, AI-policy result, and the time of verification. Link each claim to its source.
+- Mark unavailable evidence as unverified. If the user requires confirmed eligibility, exclude candidates with a required unknown field rather than guessing; otherwise show the uncertainty and ask how to handle it.
+
 ## 4. Implement narrowly
 
 - State the intended behavior and the smallest change that could satisfy it before editing.
